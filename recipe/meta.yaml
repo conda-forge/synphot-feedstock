@@ -1,5 +1,5 @@
 {% set name = "synphot" %}
-{% set version = "1.9.0" %}
+{% set version = "1.9.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5cd98a616355bf001d2e5c20dd7e6431a1090115de63ce43ba3ec08d9a04da37
+  sha256: b8404a7dd08dde278d1d0012b9409e0b997deefd7dbe259d8e4b4b2eb95a3ac8
 
 build:
   number: 0
